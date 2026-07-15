@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The talent division of Bakes Media. We turn creator audiences into real businesses — products, offers, sponsorships, and the operations that pay out beyond ad revenue." />
+  <meta name="theme-color" content="#F6F4EF" />
+  <title>Bakes Media — Talent · Turning audiences into businesses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F6F4EF;
+      --ink: #16171B;
+      --graphite: #5A5852;
+      --clay: #A8432A;
+      --line: #E4DFD5;
+      --font-display: 'Inter Tight', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--paper); color: var(--ink); font-family: var(--font-body); line-height: 1.55; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    ::selection { background: var(--clay); color: var(--paper); }
+    img, iframe { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+    .mono { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px; font-weight: 500; color: var(--graphite); }
+    .mono.ink { color: var(--ink); }
+    .mono.clay { color: var(--clay); }
+
+    h1, h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; color: var(--ink); }
+    h1 { font-size: clamp(40px, 6.4vw, 88px); letter-spacing: -0.028em; line-height: 1.02; }
+    h2 { font-size: clamp(30px, 4.6vw, 56px); }
+    h3 { font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.015em; line-height: 1.15; }
+    .clay-word { color: var(--clay); }
+    p { color: var(--graphite); font-size: 18px; line-height: 1.6; margin: 0 auto; max-width: 640px; }
+
+    nav.top { position: fixed; top: 0; left: 0; right: 0; background: rgba(246,244,239,0.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); z-index: 100; }
+    nav.top .inner { max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; align-items: center; justify-content: space-between; }
+    nav.top .nav-links { display: flex; gap: 28px; align-items: center; }
+    nav.top a { color: var(--graphite); font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; }
+    nav.top a.brand { color: var(--ink); font-size: 12px; }
+    nav.top a[data-active] { color: var(--ink); }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; background: var(--ink); color: var(--paper); font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; border-radius: 2px; font-weight: 500; }
+    .btn .arrow { color: var(--clay); }
+    .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+    .btn.ghost .arrow { color: var(--clay); }
+
+    section { padding: 96px 0; border-top: 1px solid var(--line); text-align: center; }
+    section.hero { border-top: 0; padding: 140px 0 96px; }
+    .eyebrow { margin-bottom: 16px; }
+    .lede { margin: 24px auto 0; max-width: 640px; }
+
+    .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; justify-items: center; margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--line); }
+    .stat .label { display: block; }
+    .stat .value { font-family: var(--font-mono); font-size: clamp(22px, 2.4vw, 30px); font-weight: 500; color: var(--ink); margin-top: 8px; letter-spacing: -0.02em; line-height: 1; white-space: nowrap; }
+    .stat .value.clay { color: var(--clay); }
+    .stat .value.placeholder { color: var(--graphite); }
+
+    .checklist { max-width: 640px; margin: 40px auto 0; }
+    .checklist li { padding: 20px 0; border-top: 1px solid var(--line); text-align: center; }
+    .checklist li:last-child { border-bottom: 1px solid var(--line); }
+    .checklist .title { font-family: var(--font-display); font-size: 20px; font-weight: 500; color: var(--ink); letter-spacing: -0.01em; }
+    .checklist .body { font-size: 15px; color: var(--graphite); margin-top: 6px; max-width: 480px; margin-left: auto; margin-right: auto; }
+
+    .deliv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; margin-top: 56px; }
+    .deliv { border-top: 1px solid var(--line); padding-top: 32px; text-align: center; }
+    .deliv .mono { margin-bottom: 12px; display: block; }
+    .deliv h3 { margin-bottom: 16px; }
+    .deliv p { font-size: 16px; max-width: 400px; }
+    .deliv ul.items { margin-top: 24px; }
+    .deliv ul.items li { padding: 12px 0; border-top: 1px solid var(--line); font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink); }
+
+    .step-list { margin-top: 56px; max-width: 720px; margin-left: auto; margin-right: auto; }
+    .step-row { padding: 32px 0; border-top: 1px solid var(--line); text-align: center; }
+    .step-row:last-child { border-bottom: 1px solid var(--line); }
+    .step-row .n { font-family: var(--font-mono); font-size: 20px; color: var(--graphite); letter-spacing: 0.05em; }
+    .step-row.accent .n { color: var(--clay); }
+    .step-row h3 { margin-top: 10px; }
+    .step-row p { margin-top: 10px; font-size: 16px; max-width: 520px; }
+
+    .cta-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
+
+    footer { padding: 48px 0 64px; border-top: 1px solid var(--line); text-align: center; }
+    footer .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+
+    @media (max-width: 900px) {
+      .top .nav-links a:not(.btn):not(.brand) { display: none; }
+      .stat-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .deliv-grid { grid-template-columns: 1fr; gap: 40px; }
+      h1 { font-size: 44px; }
+      h2 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top">
+    <div class="inner">
+      <a href="/" class="brand">Bakes Media</a>
+      <div class="nav-links">
+        <a href="/agency.html">Agency</a>
+        <a href="/talent.html" data-active>Talent</a>
+        <a href="/brands.html">Brands</a>
+        <a class="btn" href="#apply">Apply <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="mono eyebrow">Division 02 · Talent</div>
+        <h1>You built the audience. We build the <span class="clay-word">business.</span></h1>
+        <p class="lede">The talent division turns creator audiences into real businesses — products, offers, sponsorships, and the operations that pay out well beyond ad revenue.</p>
+        <div class="cta-actions">
+          <a class="btn" href="#apply">Apply for management <span class="arrow">→</span></a>
+          <a class="btn ghost" href="#stack">See what we cover <span class="arrow">→</span></a>
+        </div>
+
+        <div class="stat-grid">
+          <div class="stat">
+            <span class="label mono">Roster reach</span>
+            <div class="value placeholder">[XXX,XXX,XXX]</div>
+          </div>
+          <div class="stat">
+            <span class="label mono">Creator revenue generated</span>
+            <div class="value clay">[$X,XXX,XXX]</div>
+          </div>
+          <div class="stat">
+            <span class="label mono">Products launched</span>
+            <div class="value placeholder">[XX]</div>
+          </div>
+          <div class="stat">
+            <span class="label mono">Years managing talent</span>
+            <div class="value placeholder">[X]+</div>
+          </div>
+        </div>
+        <p style="margin-top: 24px; font-size: 14px;">Aggregate metrics across our managed roster. Individual creator details are private.</p>
+      </div>
+    </section>
+
+    <!-- Who this is for -->
+    <section>
+      <div class="container">
+        <div class="mono eyebrow">Qualification · Ideal fit</div>
+        <h2>Who we manage.</h2>
+        <p class="lede">We take on a small number of creators at a time. Not every audience is a business. Here&rsquo;s the creator we build alongside.</p>
+
+        <ul class="checklist">
+          <li>
+            <div class="title">You&rsquo;ve already built the audience</div>
+            <div class="body">You don&rsquo;t need us to grow you from zero. You need us to turn what you have into a compounding business.</div>
+          </li>
+          <li>
+            <div class="title">You&rsquo;re ready to build a real business</div>
+            <div class="body">Products, offers, operations, tax structure, team. Not just another AdSense line item.</div>
+          </li>
+          <li>
+            <div class="title">You want a partner, not a booking agent</div>
+            <div class="body">We run strategy alongside you. Weekly working sessions. Shared dashboards. Long-term decisions.</div>
+          </li>
+          <li>
+            <div class="title">You&rsquo;re playing a five-year game</div>
+            <div class="body">Sustainable revenue takes patience. If you need one-week viral wins, we&rsquo;re the wrong partner.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- What we cover -->
+    <section id="stack">
+      <div class="container">
+        <div class="mono eyebrow">The stack · What we cover</div>
+        <h2>Four practices. One creator business.</h2>
+        <p class="lede">A managed creator is a business with multiple revenue streams. We run all of them so you can stay in the creator seat.</p>
+
+        <div class="deliv-grid">
+          <div class="deliv">
+            <span class="mono clay">Practice 01</span>
+            <h3>Business strategy</h3>
+            <p>Positioning, pricing, portfolio design. We treat you like the operator of a media business, not the star of a channel.</p>
+            <ul class="items">
+              <li>Business model design</li>
+              <li>Revenue portfolio strategy</li>
+              <li>Quarterly OKRs</li>
+              <li>Owner-level financial reviews</li>
+            </ul>
+          </div>
+          <div class="deliv">
+            <span class="mono clay">Practice 02</span>
+            <h3>Product &amp; offer design</h3>
+            <p>The offers your audience will actually pay for. We design, package, price, and launch — courses, communities, coaching, memberships, and beyond.</p>
+            <ul class="items">
+              <li>Course &amp; community design</li>
+              <li>Launch strategy</li>
+              <li>Funnel &amp; checkout builds</li>
+              <li>Retention &amp; renewal systems</li>
+            </ul>
+          </div>
+          <div class="deliv">
+            <span class="mono clay">Practice 03</span>
+            <h3>Sponsorship pipeline</h3>
+            <p>Inbound and outbound. We source, negotiate, and execute sponsorship deals — while protecting your brand from ones that shouldn&rsquo;t exist.</p>
+            <ul class="items">
+              <li>Inbound sponsor triage</li>
+              <li>Outbound brand outreach</li>
+              <li>Deal negotiation &amp; contracts</li>
+              <li>Campaign delivery &amp; reporting</li>
+            </ul>
+          </div>
+          <div class="deliv">
+            <span class="mono clay">Practice 04</span>
+            <h3>Team &amp; operations</h3>
+            <p>The unglamorous back office that lets a creator business scale — hiring, systems, contracts, invoicing, taxes.</p>
+            <ul class="items">
+              <li>Team &amp; hiring support</li>
+              <li>Operations &amp; systems</li>
+              <li>Contracts &amp; legal referrals</li>
+              <li>Finance &amp; tax coordination</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How we work -->
+    <section>
+      <div class="container">
+        <div class="mono eyebrow">How we work · Onboarding</div>
+        <h2>From first call to fully managed.</h2>
+        <p class="lede">Management isn&rsquo;t a service you buy. It&rsquo;s a partnership we build. Here&rsquo;s how it starts.</p>
+
+        <div class="step-list">
+          <div class="step-row">
+            <div class="n">01</div>
+            <h3>Discovery</h3>
+            <p>A private call. We look at your channel, your audience, your existing revenue, and where you want the business to be in five years.</p>
+          </div>
+          <div class="step-row">
+            <div class="n">02</div>
+            <h3>Diagnosis</h3>
+            <p>We map your current revenue mix, identify the leaks, and pinpoint the biggest three levers we&rsquo;d pull in the first ninety days.</p>
+          </div>
+          <div class="step-row">
+            <div class="n">03</div>
+            <h3>Proposal</h3>
+            <p>You get a scoped partnership proposal — practices we&rsquo;d run, deliverables, cadence, and commercial terms. No packages, no pressure.</p>
+          </div>
+          <div class="step-row accent">
+            <div class="n">04</div>
+            <h3>Partnership begins</h3>
+            <p>Weekly working sessions, shared dashboards, direct access to our team. You focus on creating. We run the business.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apply CTA -->
+    <section id="apply">
+      <div class="container">
+        <div class="mono eyebrow">Next step · Apply</div>
+        <h2>Ready to <span class="clay-word">be managed?</span></h2>
+        <p class="lede">Applications are private. If we&rsquo;re the right fit, you&rsquo;ll hear back within a week. If we&rsquo;re not, we&rsquo;ll tell you honestly and often point you somewhere better.</p>
+
+        <div class="cta-actions">
+          <a class="btn" href="https://speakmeet.com/discovery">Apply for management <span class="arrow">→</span></a>
+          <a class="btn ghost" href="/">Back to Bakes Media <span class="arrow">→</span></a>
+        </div>
+        <p style="margin-top: 32px; font-size: 14px;">By application only · Roster kept intentionally small</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="mono ink">Bakes Media · Talent</div>
+        <div class="mono">© 2026 · The company connecting influence and business</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

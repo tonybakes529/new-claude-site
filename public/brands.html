@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The brands division of Bakes Media. We source and execute creator campaigns across our managed roster — so your brand shows up where attention lives, at scale, with tracked results." />
+  <meta name="theme-color" content="#F6F4EF" />
+  <title>Bakes Media — Brands · Creator campaigns for brands that measure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F6F4EF;
+      --ink: #16171B;
+      --graphite: #5A5852;
+      --clay: #A8432A;
+      --line: #E4DFD5;
+      --font-display: 'Inter Tight', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--paper); color: var(--ink); font-family: var(--font-body); line-height: 1.55; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    ::selection { background: var(--clay); color: var(--paper); }
+    img, iframe { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    input, textarea, select, button { font-family: inherit; font-size: inherit; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+    .mono { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.14em; font-size: 11px; font-weight: 500; color: var(--graphite); }
+    .mono.ink { color: var(--ink); }
+    .mono.clay { color: var(--clay); }
+
+    h1, h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; color: var(--ink); }
+    h1 { font-size: clamp(40px, 6.4vw, 88px); letter-spacing: -0.028em; line-height: 1.02; }
+    h2 { font-size: clamp(30px, 4.6vw, 56px); }
+    h3 { font-size: clamp(22px, 2.4vw, 30px); letter-spacing: -0.015em; line-height: 1.15; }
+    .clay-word { color: var(--clay); }
+    p { color: var(--graphite); font-size: 18px; line-height: 1.6; margin: 0 auto; max-width: 640px; }
+
+    nav.top { position: fixed; top: 0; left: 0; right: 0; background: rgba(246,244,239,0.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); z-index: 100; }
+    nav.top .inner { max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; align-items: center; justify-content: space-between; }
+    nav.top .nav-links { display: flex; gap: 28px; align-items: center; }
+    nav.top a { color: var(--graphite); font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; }
+    nav.top a.brand { color: var(--ink); font-size: 12px; }
+    nav.top a[data-active] { color: var(--ink); }
+
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; background: var(--ink); color: var(--paper); font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; border-radius: 2px; font-weight: 500; border: none; cursor: pointer; }
+    .btn .arrow { color: var(--clay); }
+    .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+    .btn.ghost .arrow { color: var(--clay); }
+
+    section { padding: 96px 0; border-top: 1px solid var(--line); text-align: center; }
+    section.hero { border-top: 0; padding: 140px 0 96px; }
+    .eyebrow { margin-bottom: 16px; }
+    .lede { margin: 24px auto 0; max-width: 640px; }
+
+    .cap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; margin-top: 56px; }
+    .cap { border-top: 1px solid var(--line); padding-top: 32px; text-align: center; }
+    .cap .mono { margin-bottom: 12px; display: block; }
+    .cap h3 { margin-bottom: 16px; }
+    .cap p { font-size: 16px; max-width: 400px; }
+
+    .flow { margin-top: 56px; max-width: 720px; margin-left: auto; margin-right: auto; }
+    .flow-row { padding: 32px 0; border-top: 1px solid var(--line); text-align: center; }
+    .flow-row:last-child { border-bottom: 1px solid var(--line); }
+    .flow-row .n { font-family: var(--font-mono); font-size: 20px; color: var(--graphite); letter-spacing: 0.05em; }
+    .flow-row.accent .n { color: var(--clay); }
+    .flow-row h3 { margin-top: 10px; }
+    .flow-row p { margin-top: 10px; font-size: 16px; max-width: 520px; }
+
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 56px; }
+    .why { border-top: 1px solid var(--line); padding-top: 32px; text-align: center; }
+    .why h3 { margin: 12px 0 12px; font-size: 22px; }
+    .why p { font-size: 15px; color: var(--graphite); max-width: 260px; margin: 0 auto; }
+
+    .brief-form { max-width: 640px; margin: 40px auto 0; text-align: left; }
+    .field { margin-bottom: 24px; }
+    .field label { display: block; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--graphite); margin-bottom: 8px; }
+    .field input, .field textarea, .field select { width: 100%; padding: 14px 16px; background: transparent; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); font-family: var(--font-body); font-size: 16px; }
+    .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--ink); }
+    .field textarea { min-height: 120px; resize: vertical; }
+    .form-actions { text-align: center; margin-top: 32px; }
+
+    .cta-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
+
+    footer { padding: 48px 0 64px; border-top: 1px solid var(--line); text-align: center; }
+    footer .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+
+    @media (max-width: 900px) {
+      .top .nav-links a:not(.btn):not(.brand) { display: none; }
+      .cap-grid { grid-template-columns: 1fr; gap: 40px; }
+      .why-grid { grid-template-columns: 1fr; gap: 40px; }
+      h1 { font-size: 44px; }
+      h2 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="top">
+    <div class="inner">
+      <a href="/" class="brand">Bakes Media</a>
+      <div class="nav-links">
+        <a href="/agency.html">Agency</a>
+        <a href="/talent.html">Talent</a>
+        <a href="/brands.html" data-active>Brands</a>
+        <a class="btn" href="#brief">Brief us <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="mono eyebrow">Division 03 · Brands</div>
+        <h1>Show up where <span class="clay-word">attention</span> lives.</h1>
+        <p class="lede">The brands division sources and executes creator campaigns across our managed roster — so your brand reaches the audiences that move markets, with tracking that ties spend to outcomes.</p>
+        <div class="cta-actions">
+          <a class="btn" href="#brief">Brief us on a campaign <span class="arrow">→</span></a>
+          <a class="btn ghost" href="#capabilities">See what we do <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="capabilities">
+      <div class="container">
+        <div class="mono eyebrow">Capabilities · What we do</div>
+        <h2>Full-service creator campaigns. Nothing outsourced.</h2>
+        <p class="lede">We handle the entire campaign — from brief to attribution. No agency layers. No handoffs. One operator, end to end.</p>
+
+        <div class="cap-grid">
+          <div class="cap">
+            <span class="mono clay">Capability 01</span>
+            <h3>Campaign strategy</h3>
+            <p>We start with your goal — awareness, launch, direct response — and design the campaign around the outcome, not the deliverable.</p>
+          </div>
+          <div class="cap">
+            <span class="mono clay">Capability 02</span>
+            <h3>Creator matching</h3>
+            <p>We match your brand to the creators in our managed roster whose audience actually moves the metric you care about.</p>
+          </div>
+          <div class="cap">
+            <span class="mono clay">Capability 03</span>
+            <h3>Content production</h3>
+            <p>Our agency-side production team runs the shoot, edit, and delivery — so the content matches your brand standards without your creative team being on every call.</p>
+          </div>
+          <div class="cap">
+            <span class="mono clay">Capability 04</span>
+            <h3>Attribution &amp; reporting</h3>
+            <p>Tracking is built in from the brief. You see reach, engagement, and — where possible — tracked pipeline or sales, not vanity screenshots.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section>
+      <div class="container">
+        <div class="mono eyebrow">The flow · Brief to results</div>
+        <h2>How a campaign runs.</h2>
+        <p class="lede">Every campaign goes through the same four phases. No mystery. No surprises. Clear checkpoints from brief to reporting.</p>
+
+        <div class="flow">
+          <div class="flow-row">
+            <div class="n">01</div>
+            <h3>Brief</h3>
+            <p>You share the goal, the audience, the budget, and the timing. We come back within 72 hours with a shortlist of creator options and a campaign shape.</p>
+          </div>
+          <div class="flow-row">
+            <div class="n">02</div>
+            <h3>Match &amp; approve</h3>
+            <p>You approve the creators and the concept. We handle contracts, deliverables, and creative guardrails so your brand shows up right.</p>
+          </div>
+          <div class="flow-row">
+            <div class="n">03</div>
+            <h3>Produce &amp; launch</h3>
+            <p>Our team runs production alongside the creator. You get preview windows on final content. We handle publishing, cross-promotion, and paid amplification if it&rsquo;s in scope.</p>
+          </div>
+          <div class="flow-row accent">
+            <div class="n">04</div>
+            <h3>Report &amp; iterate</h3>
+            <p>You get a full report with reach, engagement, and tracked outcomes. If it&rsquo;s an ongoing partnership, we roll the learnings into round two.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section>
+      <div class="container">
+        <div class="mono eyebrow">Why us · The advantage</div>
+        <h2>Three reasons brands work with us.</h2>
+
+        <div class="why-grid">
+          <div class="why">
+            <span class="mono">Advantage 01</span>
+            <h3>We manage the roster</h3>
+            <p>Every creator we place is one we already manage. That means aligned incentives, faster turnarounds, and no third-party middlemen taking a cut.</p>
+          </div>
+          <div class="why">
+            <span class="mono">Advantage 02</span>
+            <h3>We&rsquo;re operators, not order-takers</h3>
+            <p>Our team has run the growth engine on the agency side. We know what makes creator content actually convert, not just get views.</p>
+          </div>
+          <div class="why">
+            <span class="mono">Advantage 03</span>
+            <h3>Attribution is standard</h3>
+            <p>We build tracking into the brief. If a campaign can be measured to a tracked outcome, we&rsquo;ll instrument it — no separate ask.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brief form -->
+    <section id="brief">
+      <div class="container">
+        <div class="mono eyebrow">Next step · Brief</div>
+        <h2>Tell us about the <span class="clay-word">campaign.</span></h2>
+        <p class="lede">Share as much or as little as you have. We&rsquo;ll come back within 72 hours with a shortlist and a shape for the campaign — or a straight answer if we&rsquo;re not the right fit.</p>
+
+        <form class="brief-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Thanks — we\'ll be in touch within 72 hours.');">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" required />
+          </div>
+          <div class="field">
+            <label for="email">Work email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+          <div class="field">
+            <label for="goal">Campaign goal</label>
+            <select id="goal" name="goal">
+              <option value="">Select the primary outcome…</option>
+              <option>Brand awareness</option>
+              <option>Product launch</option>
+              <option>Direct response / sales</option>
+              <option>Category education</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="budget">Budget range (USD)</label>
+            <select id="budget" name="budget">
+              <option value="">Select a range…</option>
+              <option>Under $25K</option>
+              <option>$25K – $100K</option>
+              <option>$100K – $500K</option>
+              <option>$500K+</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="brief">The brief</label>
+            <textarea id="brief" name="brief" placeholder="Audience, timing, deliverables you&rsquo;re considering — whatever you&rsquo;ve got."></textarea>
+          </div>
+          <div class="form-actions">
+            <button class="btn" type="submit">Send the brief <span class="arrow">→</span></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="mono ink">Bakes Media · Brands</div>
+        <div class="mono">© 2026 · The company connecting influence and business</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
